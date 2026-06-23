@@ -1,0 +1,6 @@
+__pycache__/
+*.pt
+runs/
+datasets/
+*.zip
+.DS_Store
