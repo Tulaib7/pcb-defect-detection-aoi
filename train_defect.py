@@ -1,10 +1,3 @@
-"""
-train_defect.py
-Train and evaluate a YOLOv8 detector on a PCB-defect dataset (YOLOv8 format).
-
-Usage:
-    python train_defect.py --data /path/to/data.yaml --epochs 40 --model yolov8n.pt
-"""
 import argparse
 from ultralytics import YOLO
 
